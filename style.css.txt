@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; background: #f4f7f4; color: #222; }
+h1 { color: #1b6b3a; }
+.totals { display: flex; gap: 8px; }
+.totals div { flex: 1; background: white; padding: 12px; border-radius: 8px; text-align: center; }
+.totals b { display: block; font-size: 28px; color: #1b6b3a; }
+form { display: grid; gap: 8px; margin: 16px 0; }
+input, select, button { padding: 10px; font-size: 16px; border: 1px solid #bbb; border-radius: 6px; }
+button { background: #1b6b3a; color: white; border: none; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }

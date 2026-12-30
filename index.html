@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Waste Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>E-Waste Tracker</h1>
+  <section class="totals">
+    <div><b>{{total0}}</b>Repair/reuse</div>
+    <div><b>{{total1}}</b>Recycle</div>
+    <div><b>{{total2}}</b>Dispose</div>
+  </section>
+  <form method="post" action="/">
+    <input name="item" placeholder="Item (e.g. keypad mobile)" required>
+    <input name="quantity" type="number" min="1" placeholder="Quantity" required>
+    <input name="source" placeholder="Collected from" required>
+    <select name="action">
+      <option>Repair/reuse</option><option>Recycle</option><option>Dispose</option>
+    </select>
+    <input name="destination" placeholder="Sent to" required>
+    <button>Add record</button>
+  </form>
+  <div class="scroll">
+    <table>
+      <tr><th>Date</th><th>Item</th><th>Qty</th><th>Source</th><th>Action</th><th>Sent to</th></tr>
+      {{rows}}
+    </table>
+  </div>
+</body>
+</html>
